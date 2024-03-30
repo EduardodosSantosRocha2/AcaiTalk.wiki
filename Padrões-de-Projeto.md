@@ -41,9 +41,9 @@ Utilizamos a Fachada para evitar a repetição de código e tornar nosso process
 Dessa forma, o pedido é feito de forma consistente e padronizada para todos os produtos, economizando tempo e recursos e fornece uma interface simplificada e unificada, ao encapsular grande parte da complexidade do sistema.
 
 <p align="center">
-    <img src="" />
+    <img src="" alt="DiagramaFachada"/>
 </p>
 
 <p align="center">
-    <img src="" alt="TrechoCodigoDecorator" />
+    <img src="" alt="TrechoCodigoFachada" />
 </p>
