@@ -1,6 +1,6 @@
-## Prefira interfaces a classe
+## Princípio da Segregação de Interfaces:
 
-## Responsabilidade única
+## Princípio da Responsabilidade Única: O princípio de responsabilidade única tem por objetivo, a classe ter apenas uma responsabilidade, como é possível perceber na classe factory(AcaiStore1) e Obsever(Instagram)
 
 ## Demeter 
 
