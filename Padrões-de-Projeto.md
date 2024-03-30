@@ -47,3 +47,18 @@ Dessa forma, o pedido é feito de forma consistente e padronizada para todos os 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734971219574915/facade.png?ex=661aef01&is=66087a01&hm=47da6f7effc4a8773ab8d19e60393e86da4ea1e8677b246760b67fa0cd2c6d45&" alt="TrechoCodigoFachada" />
 </p>
+
+## Observer
+Quando acontecer algum evento comemorativo na loja de açaí, o padrão visitor consegue emitir alerta para os observadores caso existam atualizações. 
+Usamos o padrão de projeto Visitor para lidar com eventos comemorativos que acontecem em nossa loja de açaí. Esse padrão possibilita ao sistema enviar alerta aos observadores sempre que o sujeito é alterado.
+No nosso código, o sujeito é um eventoComemorativo (do tipo EventoComemorativo) e o observador é o Instagram, então sempre que alguma propriedade do eventoComemorativo (nome, data e desconto) é adicionada ou atualizada, o observador é notificado e cria um post com esses dados no Instagram.
+Isso proporciona uma maneira eficiente de manter nossos clientes informados sobre eventos especiais e promoções que acontecerão em nossa loja. 
+
+
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735840908513310/cec5b92a-7c0d-4cf6-b89e-817f8cc6545f.jpg?ex=661aefd0&is=66087ad0&hm=eb29fd9002a77937f7764adcae4ca75212b6e5922fb3bec47a87096ba5026bc5&" alt="DiagramaObserver"/>
+</p>
+
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223737051762131024/obsever.png?ex=661af0f1&is=66087bf1&hm=ce649519b6b7bae76fb69b8490129ee5d1e39bee80f8482089ce178b2ce9bbf5&" alt="TrechoCodigoObserver" />
+</p>
