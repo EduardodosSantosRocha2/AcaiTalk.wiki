@@ -1,6 +1,6 @@
 ## Princípio da Segregação de Interfaces:
 
-## Princípio da Responsabilidade Única: O princípio de responsabilidade única tem por objetivo, a classe ter apenas uma responsabilidade, como é possível perceber na classe factory(AcaiStore1) e Obsever(Instagram)
+Princípio da Responsabilidade Única: O princípio de responsabilidade única tem por objetivo, a classe ter apenas uma responsabilidade, como é possível perceber na classe factory(AcaiStore1) e Obsever(Instagram)
 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735454927421611/factory.png?ex=661aef74&is=66087a74&hm=10c3f29720419e6da76a0cdf55bc7b679b9b925b15ef5c9651f87404131cf837&" alt="TrechoCodigoFactory" width="900" height="700"/>
