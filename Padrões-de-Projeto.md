@@ -18,3 +18,9 @@ nos permite gerenciar eficientemente a relação entre tipos e tamanhos de aça�
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223699454088187998/aaaaa_resized.png?ex=661acded&is=660858ed&hm=fd06802ee517c59024609bc9d136aacdeea54e6238e1bdc8393dfe2b9dfb7682&" alt="Diagrama Singleton" />
 </p>
+
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223700059313410088/SingletonAcaiStore1_resized.png?ex=661ace7d&is=6608597d&hm=e7154d379bd642da723e8c52852e06abb8192f349d4845adcfcaecb57b7afcd8&" alt="TrechoCodigoSingleton" />
+</p>
+
+
