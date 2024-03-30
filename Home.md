@@ -1,3 +1,5 @@
 # Bem-vindo ao wiki do AçaiTalk!
-![Logo AçaiTalk](https://media.discordapp.net/attachments/899694512002203670/1223645295058092083/AcaiTalklogo.jpg?ex=661a9b7c&is=6608267c&hm=44ec5d4b36d18daff88c676404650965630aee2b74c86b4d4963488cd258a7e2&=&format=webp&width=468&height=468)
+
+
+https://media.discordapp.net/attachments/899694512002203670/1223645295058092083/AcaiTalklogo.jpg?ex=661a9b7c&is=6608267c&hm=44ec5d4b36d18daff88c676404650965630aee2b74c86b4d4963488cd258a7e2&=&format=webp&width=468&height=468
 
