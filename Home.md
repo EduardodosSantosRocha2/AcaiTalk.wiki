@@ -1,1 +1,2 @@
-Bem-vindo ao wiki do AçaiTalk!
+# Bem-vindo ao wiki do AçaiTalk!
+
