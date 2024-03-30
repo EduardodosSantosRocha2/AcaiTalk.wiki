@@ -1,7 +1,7 @@
 ### Abaixo será apresentado os padrões de projetos usados
 
 ## Factory
-Implementamos o padrão Factory para simplificar a criação dos quatro tipos de açaí de nossa loja, que variam conforme o tamanho (small, medium, large e extra large).Com esse padrão de projeto, centralizamos o processo de criação dos objetos em um único lugar e quando o cliente escolhe um determinado tamanho de açaí basta percorrer o código da fábrica e o açaí é criado. O uso do Factory é muito importante para garantir a eficiência, consistência e organização no processo de criar os açaís, pois organiza a lógica de criação de todos os tamanhos em um mesmo lugar em vez de espalhar o código por diversas partes do projeto. Isso simplifica o código deixando-o mais fácil de entender e manter, além de estar aberto a extensões no futuro caso a loja decida vender um novo tamanho basta adicioná-lo dentro da fábrica.
+Implementamos o padrão Factory para simplificar a criação dos quatro tipos de açaí de nossa loja, que variam conforme o tamanho (small, medium, large e extra large). Com esse padrão de projeto, centralizamos o processo de criação dos objetos em um único lugar e quando o cliente escolhe um determinado tamanho de açaí basta percorrer o código da fábrica e o açaí é criado. O uso do Factory é muito importante para garantir a eficiência, consistência e organização no processo de criar os açaís, ao organizar a lógica de criação de todos os tamanhos em um mesmo lugar em vez de espalhar o código por diversas partes do projeto. Isso simplifica o código deixando-o mais fácil de entender e manter, além de estar aberto a extensões no futuro caso a loja decida vender um novo tamanho basta adicioná-lo na fábrica.
 
 
 <p align="center">
@@ -25,7 +25,7 @@ Como nossa loja possui 4 tamanhos de açaí, o padrão de projeto Singleton perm
 </p>
 
 ## Decorator
-O padrão Decorator permite adicionar ingredientes extras nos produtos de nossa loja, como granola, frutas e cobertura. Isso significa que podemos criar diferentes combinações de açaí de acordo com o pedido de cada cliente.
+O padrão Decorator permite adicionar ingredientes extras nos produtos de nossa loja, como granola, frutas e cobertura. Isso significa que podemos criar diferentes combinações de açaí conforme o pedido de cada cliente.
 Além disso, o Decorator nos possibilita ajustar a descrição e o preço de cada produto conforme os extras vão sendo adicionados no produto, garantindo que o cliente saiba exatamente o que está sendo adicionado e quanto custa cada personalização.
 Esse método para adicionar ingredientes também mantém o nosso código flexível para extensões no futuro (caso exista a inclusão de novos ingredientes não é necessário modificar o código atual, apenas estender a classe AcaiDecorator e criar a classe do novo ingrediente).
 
@@ -52,7 +52,7 @@ Dessa forma, o pedido é feito de forma consistente e padronizada para todos os 
 ## Observer
 Quando acontecer algum evento comemorativo na loja de açaí, o padrão visitor consegue emitir alerta para os observadores caso existam atualizações. 
 Usamos o padrão de projeto Visitor para lidar com eventos comemorativos que acontecem em nossa loja de açaí. Esse padrão possibilita ao sistema enviar alerta aos observadores sempre que o sujeito é alterado.
-No nosso código, o sujeito é um eventoComemorativo (do tipo EventoComemorativo) e o observador é o Instagram, então sempre que alguma propriedade do eventoComemorativo (nome, data e desconto) é adicionada ou atualizada, o observador é notificado e cria um post com esses dados no Instagram.
+No nosso código, o sujeito é um evento Comemorativo (do tipo EventoComemorativo) e o observador é o Instagram, então sempre que alguma propriedade do evento Comemorativo (nome, data e desconto) é adicionada ou atualizada, o observador é notificado e cria um post com esses dados no Instagram.
 Isso proporciona uma maneira eficiente de manter nossos clientes informados sobre eventos especiais e promoções que acontecerão em nossa loja. 
 
 
