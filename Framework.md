@@ -17,6 +17,6 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 * Projeto Open Source: Como já foi comentado, uma das grandes vantagens é que sempre há uma comunidade disposta a ajudar quando você precisa descobrir como fazer alguma parte do código.
 
 ## Desvantagens 
-* Dependência da comunidade pode causar atrasos na resolução de problemas.
+* Lentidão de abertura de arquivos.
 * Qualidade do código pode ser variável devido a diferentes contribuidores.
-* Uso de bibliotecas de código aberto pode introduzir riscos de segurança e confiabilidade. 
+* Uso de código aberto pode introduzir riscos de segurança e confiabilidade. 
