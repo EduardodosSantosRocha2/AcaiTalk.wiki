@@ -1,1 +1,0 @@
-falar dos  Princípios de Projeto
