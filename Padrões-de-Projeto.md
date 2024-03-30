@@ -35,3 +35,7 @@ Esse método para adicionar ingredientes também mantém o nosso código flexív
 <p align="center">
     <img src="" alt="TrechoCodigoDecorator" />
 </p>
+
+## Fachada
+Utilizamos a Fachada para evitar a repetição de código e tornar nosso processo mais eficiente, pois percebemos que todos os itens possuem etapas comuns, independente do tamanho. Sendo assim, criamos uma fachada que possui o método ReadyRequest que simula o pedido, e dentro dele está a chamada aos métodos de produzir, embalar e precificar os produtos.
+Dessa forma, o pedido é feito de forma consistente e padronizada para todos os produtos, economizando tempo e recursos e fornece uma interface simplificada e unificada, ao encapsular grande parte da complexidade do sistema.
