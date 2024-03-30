@@ -5,11 +5,12 @@ Implementamos o padrão Factory para simplificar a criação dos quatro tipos de
 
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735133585150153/image_3.png?ex=661aef27&is=66087a27&hm=7a5d76d300590bbd078642eca88b0a89ddae41ca5097222f34cc6254b56fcf81&" alt="Diagrama Factory" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735133585150153/image_3.png?ex=661aef27&is=66087a27&hm=7a5d76d300590bbd078642eca88b0a89ddae41ca5097222f34cc6254b56fcf81&" alt="Diagrama Factory"/>
 </p>
 
+
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735454927421611/factory.png?ex=661aef74&is=66087a74&hm=10c3f29720419e6da76a0cdf55bc7b679b9b925b15ef5c9651f87404131cf837&" alt="TrechoCodigoFactory" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735454927421611/factory.png?ex=661aef74&is=66087a74&hm=10c3f29720419e6da76a0cdf55bc7b679b9b925b15ef5c9651f87404131cf837&" alt="TrechoCodigoFactory" width="900" height="700"/>
 </p>
 
 ## Singleton
@@ -20,7 +21,7 @@ Como nossa loja possui 4 tamanhos de açaí, o padrão de projeto Singleton perm
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734127866675301/SingletonAcaiStore1.png?ex=661aee37&is=66087937&hm=3dfbc168d32f560ab16cae83a144d52d23134607565087db4ea4df891109e75f&" alt="TrechoCodigoSingleton" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734127866675301/SingletonAcaiStore1.png?ex=661aee37&is=66087937&hm=3dfbc168d32f560ab16cae83a144d52d23134607565087db4ea4df891109e75f&" alt="TrechoCodigoSingleton" width="900" height="700"/>
 </p>
 
 ## Decorator
@@ -33,7 +34,7 @@ Esse método para adicionar ingredientes também mantém o nosso código flexív
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733652278743080/decorator.png?ex=661aedc6&is=660878c6&hm=1bbb9335d90191417588315df5ff53268161125c6a9cc6fe3a9a1df5d5abbe4e&" alt="TrechoCodigoDecorator" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733652278743080/decorator.png?ex=661aedc6&is=660878c6&hm=1bbb9335d90191417588315df5ff53268161125c6a9cc6fe3a9a1df5d5abbe4e&" alt="TrechoCodigoDecorator" width="900" height="700"/>
 </p>
 
 ## Fachada
@@ -45,7 +46,7 @@ Dessa forma, o pedido é feito de forma consistente e padronizada para todos os 
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734971219574915/facade.png?ex=661aef01&is=66087a01&hm=47da6f7effc4a8773ab8d19e60393e86da4ea1e8677b246760b67fa0cd2c6d45&" alt="TrechoCodigoFachada" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734971219574915/facade.png?ex=661aef01&is=66087a01&hm=47da6f7effc4a8773ab8d19e60393e86da4ea1e8677b246760b67fa0cd2c6d45&" alt="TrechoCodigoFachada" width="900" height="700"/>
 </p>
 
 ## Observer
@@ -60,5 +61,5 @@ Isso proporciona uma maneira eficiente de manter nossos clientes informados sobr
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223737051762131024/obsever.png?ex=661af0f1&is=66087bf1&hm=ce649519b6b7bae76fb69b8490129ee5d1e39bee80f8482089ce178b2ce9bbf5&" alt="TrechoCodigoObserver" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223737051762131024/obsever.png?ex=661af0f1&is=66087bf1&hm=ce649519b6b7bae76fb69b8490129ee5d1e39bee80f8482089ce178b2ce9bbf5&" alt="TrechoCodigoObserver" width="900" height="700"/>
 </p>
