@@ -23,4 +23,13 @@ nos permite gerenciar eficientemente a relação entre tipos e tamanhos de aça�
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223700059313410088/SingletonAcaiStore1_resized.png?ex=661ace7d&is=6608597d&hm=e7154d379bd642da723e8c52852e06abb8192f349d4845adcfcaecb57b7afcd8&" alt="TrechoCodigoSingleton" />
 </p>
 
+## Decorator
+O padrão de design Decorator é como uma ferramenta mágica que usamos em nossa loja de açaí. Ele nos permite adicionar ingredientes extras, como cobertura, frutas e granola, aos nossos produtos de forma fácil e flexível. Isso significa que podemos criar diferentes combinações de açaí com sabores únicos para nossos clientes. Além disso, o Decorator nos permite ajustar o preço e a descrição de cada produto conforme adicionamos esses extras. É como se estivéssemos montando um quebra-cabeça de sabores, onde cada peça adicional torna a experiência do cliente ainda mais deliciosa e personalizada.
 
+<p align="center">
+    <img src="" />
+</p>
+
+<p align="center">
+    <img src="" alt="TrechoCodigoDecorator" />
+</p>
