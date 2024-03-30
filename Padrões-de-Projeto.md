@@ -5,22 +5,22 @@ Implementamos o padrão Factory para simplificar a criação dos quatro tipos de
 
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223692368889249943/a_resized.JPG?ex=661ac753&is=66085253&hm=54b4323b729d08f4e384ee19967912b4b9249035107202c16acefbbdf43d2beb&" alt="Diagrama Factory" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735133585150153/image_3.png?ex=661aef27&is=66087a27&hm=7a5d76d300590bbd078642eca88b0a89ddae41ca5097222f34cc6254b56fcf81&" alt="Diagrama Factory" />
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223693116645703813/factoryAcaiStore1_resized_1.png?ex=661ac806&is=66085306&hm=e259413adca28155f19114aa6db0e521d5bd95c583f505615a71b678a4c5feac&" alt="TrechoCodigoFactory" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735454927421611/factory.png?ex=661aef74&is=66087a74&hm=10c3f29720419e6da76a0cdf55bc7b679b9b925b15ef5c9651f87404131cf837&" alt="TrechoCodigoFactory" />
 </p>
 
 ## Singleton
 Como nossa loja possui 4 tamanhos de açaí, o padrão de projeto Singleton permite garantir que será criada apenas uma instância para cada tamanho disponível, ou seja, independente do tamanho escolhido pelo cliente, o sistema terá apenas uma instância que corresponde a esse tamanho de açaí. Isso garante a consistência no processo de produção, garantindo que cada tamanho oferecido aos clientes seja único e de alta qualidade.
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223699454088187998/aaaaa_resized.png?ex=661acded&is=660858ed&hm=fd06802ee517c59024609bc9d136aacdeea54e6238e1bdc8393dfe2b9dfb7682&" alt="Diagrama Singleton" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733881782538360/aaaaa.png?ex=661aedfd&is=660878fd&hm=ae2c95b4e6deb664b4349553223580b2ea7c5c6b501e84a708b94b101735628f&" alt="Diagrama Singleton" />
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223700059313410088/SingletonAcaiStore1_resized.png?ex=661ace7d&is=6608597d&hm=e7154d379bd642da723e8c52852e06abb8192f349d4845adcfcaecb57b7afcd8&" alt="TrechoCodigoSingleton" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734127866675301/SingletonAcaiStore1.png?ex=661aee37&is=66087937&hm=3dfbc168d32f560ab16cae83a144d52d23134607565087db4ea4df891109e75f&" alt="TrechoCodigoSingleton" />
 </p>
 
 ## Decorator
@@ -29,11 +29,11 @@ Além disso, o Decorator nos possibilita ajustar a descrição e o preço de cad
 Esse método para adicionar ingredientes também mantém o nosso código flexível para extensões no futuro (caso exista a inclusão de novos ingredientes não é necessário modificar o código atual, apenas estender a classe AcaiDecorator e criar a classe do novo ingrediente).
 
 <p align="center">
-    <img src="" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223731868873265204/12a17ced-1b79-4d0c-9dbc-6169fee15eba.jpg?ex=661aec1d&is=6608771d&hm=9271da6da037fb74ab358fda5b45ffc09e9f7f6f92d091bff9f439d074e4c17c&" alt="DiagramaDecorator"/>
 </p>
 
 <p align="center">
-    <img src="" alt="TrechoCodigoDecorator" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733652278743080/decorator.png?ex=661aedc6&is=660878c6&hm=1bbb9335d90191417588315df5ff53268161125c6a9cc6fe3a9a1df5d5abbe4e&" alt="TrechoCodigoDecorator" />
 </p>
 
 ## Fachada
@@ -41,9 +41,9 @@ Utilizamos a Fachada para evitar a repetição de código e tornar nosso process
 Dessa forma, o pedido é feito de forma consistente e padronizada para todos os produtos, economizando tempo e recursos e fornece uma interface simplificada e unificada, ao encapsular grande parte da complexidade do sistema.
 
 <p align="center">
-    <img src="" alt="DiagramaFachada"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734335459299440/fachada.JPG?ex=661aee69&is=66087969&hm=158a0b872b70e8201b4fccd4fde257eb7a6c1a49652649ea1fcd95c71df93865&" alt="DiagramaFachada"/>
 </p>
 
 <p align="center">
-    <img src="" alt="TrechoCodigoFachada" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734971219574915/facade.png?ex=661aef01&is=66087a01&hm=47da6f7effc4a8773ab8d19e60393e86da4ea1e8677b246760b67fa0cd2c6d45&" alt="TrechoCodigoFachada" />
 </p>
