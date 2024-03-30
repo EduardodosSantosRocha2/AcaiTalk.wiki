@@ -4,3 +4,4 @@ Apache POI é um framework Java utilizado para leitura e escrita em um documento
 ![Logo apache POI](https://cdn.discordapp.com/attachments/899694512002203670/1223649071202435092/apache_poi_logo_icon_170566.png?ex=661a9f00&is=66082a00&hm=eaebd3f38ccf18e17a4ae21fc235677955bbc828cd6af29a7e77d72136e2972f&)
 
 ## Escolha do Framework
+Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou por utilizar o framework Apache POI de leitura e escrita de documentos do Microsoft Office altamente benéfico e amplamente documentado.
