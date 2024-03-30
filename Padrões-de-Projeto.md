@@ -1,0 +1,1 @@
+falar dos Padrões de Projeto
