@@ -12,4 +12,9 @@ Implementamos o padrão de design Factory para simplificar a criação dos quatr
 </p>
 
 ## Singleton
-O padrão de design Singleton é uma ferramenta vital em nossa loja de açaí, especialmente quando se trata de gerenciar diferentes tamanhos. Ele nos permite garantir que tenhamos apenas uma instância de cada tipo de açaí para cada tamanho disponível. Isso significa que, independentemente do tamanho escolhido pelo cliente, teremos apenas uma instância desse tipo de açaí em nosso sistema. Essa abordagem nos ajuda a manter a consistência em nosso estoque e processos de produção, garantindo que cada tamanho oferecido aos nossos clientes seja único e de alta qualidade. Em suma, o padrão Singleton nos permite gerenciar eficientemente a relação entre tipos e tamanhos de açaí em nossa loja, garantindo uma experiência consistente para nossos clientes.
+O padrão de design Singleton é uma ferramenta vital em nossa loja de açaí, especialmente quando se trata de gerenciar diferentes tamanhos. Ele nos permite garantir que tenhamos apenas uma instância de cada tipo de açaí para cada tamanho disponível. Isso significa que, independentemente do tamanho escolhido pelo cliente, teremos apenas uma instância desse tipo de açaí em nosso sistema. Essa abordagem nos ajuda a manter a consistência em nosso estoque e processos de produção, garantindo que cada tamanho oferecido aos nossos clientes seja único e de alta qualidade. Em suma, o padrão Singleton 
+nos permite gerenciar eficientemente a relação entre tipos e tamanhos de açaí em nossa loja, garantindo uma experiência consistente para nossos clientes.
+
+<p align="center">
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223699454088187998/aaaaa_resized.png?ex=661acded&is=660858ed&hm=fd06802ee517c59024609bc9d136aacdeea54e6238e1bdc8393dfe2b9dfb7682&" alt="Diagrama Singleton" />
+</p>
