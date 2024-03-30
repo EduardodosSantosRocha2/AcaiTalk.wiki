@@ -1,14 +1,15 @@
 ### Abaixo será apresentado os padrões de projetos usados
 
 ## Factory
-O Factory Method é um padrão criacional de projeto que fornece uma interface para criar objetos em uma superclasse, mas permite que as subclasses alterem o tipo de objetos que serão criados. Portanto, o padrão Factory foi utilizado na criação da loja de Açaí (AcaiStore1).
+Implementamos o padrão de design Factory para simplificar a criação dos quatro tipos de açaí, os quais variam de acordo com o tamanho. Com a Factory, centralizamos esse processo de criação em um único lugar. Isso significa que, em vez de espalhar a lógica de criação em diferentes partes do código, podemos reunir tudo em uma fábrica dedicada. Assim, quando um cliente solicita um determinado tamanho de açaí, nossa Factory entra em ação, produzindo o tipo correspondente de açaí de forma eficiente e consistente. Isso não apenas simplifica nosso código, tornando-o mais fácil de entender e manter, mas também nos permite escalar facilmente, caso queiramos adicionar novos tipos de açaí no futuro. Em resumo, o padrão Factory é a chave para garantir uma produção eficiente e organizada dos diferentes tipos de açaí em nossa loja.
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223683898496647178/image.png?ex=661abf70&is=66084a70&hm=45708898d54ae9c1871f22a0d9bf6702db7309ab8f23f5e83655ab6d4378f5c5&" alt="Diagrama Factory" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223692368889249943/a_resized.JPG?ex=661ac753&is=66085253&hm=54b4323b729d08f4e384ee19967912b4b9249035107202c16acefbbdf43d2beb&" alt="Diagrama Factory" />
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223689244531364000/factoryAcaiStore1_resized.png?ex=661ac46a&is=66084f6a&hm=ad77dba99363c0f62505b9e4a88e870640f5e2f7a83e65da1fe8b759de7caab1&" alt="TrechoCodigoFactory" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223693116645703813/factoryAcaiStore1_resized_1.png?ex=661ac806&is=66085306&hm=e259413adca28155f19114aa6db0e521d5bd95c583f505615a71b678a4c5feac&" alt="TrechoCodigoFactory" />
 </p>
 
+## Singleton
 
