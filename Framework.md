@@ -14,5 +14,9 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 ## Vantagens
 * Facilidade de implementação: framework bem documentado e de fácil implementação.
 * Suporte da Comunidade: Devido ser um projeto de código aberto é mantido pela comunidade de desenvolvedores, ou seja, correções e ajustes estão sempre sendo soltos a comunidade.
-* Projeto Open Source: Como já foi comentado, uma das grandes vantagens é que sempre há uma comunidade disposta a ajudar quando você precisa descobrir como fazer alguma parte do código. 
- 
+* Projeto Open Source: Como já foi comentado, uma das grandes vantagens é que sempre há uma comunidade disposta a ajudar quando você precisa descobrir como fazer alguma parte do código.
+
+## Desvantagens 
+* Dependência da comunidade pode causar atrasos na resolução de problemas.
+* Qualidade do código pode ser variável devido a diferentes contribuidores.
+* Uso de bibliotecas de código aberto pode introduzir riscos de segurança e confiabilidade. 
