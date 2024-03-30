@@ -1,7 +1,8 @@
 ### Abaixo será apresentado os padrões de projetos usados
 
 ## Factory
-Implementamos o padrão de design Factory para simplificar a criação dos quatro tipos de açaí, os quais variam de acordo com o tamanho. Com a Factory, centralizamos esse processo de criação em um único lugar. Isso significa que, em vez de espalhar a lógica de criação em diferentes partes do código, podemos reunir tudo em uma fábrica dedicada. Assim, quando um cliente solicita um determinado tamanho de açaí, nossa Factory entra em ação, produzindo o tipo correspondente de açaí de forma eficiente e consistente. Isso não apenas simplifica nosso código, tornando-o mais fácil de entender e manter, mas também nos permite escalar facilmente, caso queiramos adicionar novos tipos de açaí no futuro. Em resumo, o padrão Factory é a chave para garantir uma produção eficiente e organizada dos diferentes tipos de açaí em nossa loja.
+Implementamos o padrão Factory para simplificar a criação dos quatro tipos de açaí de nossa loja, que variam conforme o tamanho (small, medium, large e extra large).Com esse padrão de projeto, centralizamos o processo de criação dos objetos em um único lugar e quando o cliente escolhe um determinado tamanho de açaí basta percorrer o código da fábrica e o açaí é criado. O uso do Factory é muito importante para garantir a eficiência, consistência e organização no processo de criar os açaís, pois organiza a lógica de criação de todos os tamanhos em um mesmo lugar em vez de espalhar o código por diversas partes do projeto. Isso simplifica o código deixando-o mais fácil de entender e manter, além de estar aberto a extensões no futuro caso a loja decida vender um novo tamanho basta adicioná-lo dentro da fábrica.
+
 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223692368889249943/a_resized.JPG?ex=661ac753&is=66085253&hm=54b4323b729d08f4e384ee19967912b4b9249035107202c16acefbbdf43d2beb&" alt="Diagrama Factory" />
@@ -12,8 +13,7 @@ Implementamos o padrão de design Factory para simplificar a criação dos quatr
 </p>
 
 ## Singleton
-O padrão de design Singleton é uma ferramenta vital em nossa loja de açaí, especialmente quando se trata de gerenciar diferentes tamanhos. Ele nos permite garantir que tenhamos apenas uma instância de cada tipo de açaí para cada tamanho disponível. Isso significa que, independentemente do tamanho escolhido pelo cliente, teremos apenas uma instância desse tipo de açaí em nosso sistema. Essa abordagem nos ajuda a manter a consistência em nosso estoque e processos de produção, garantindo que cada tamanho oferecido aos nossos clientes seja único e de alta qualidade. Em suma, o padrão Singleton 
-nos permite gerenciar eficientemente a relação entre tipos e tamanhos de açaí em nossa loja, garantindo uma experiência consistente para nossos clientes.
+Como nossa loja possui 4 tamanhos de açaí, o padrão de projeto Singleton permite garantir que será criada apenas uma instância para cada tamanho disponível, ou seja, independente do tamanho escolhido pelo cliente, o sistema terá apenas uma instância que corresponde a esse tamanho de açaí. Isso garante a consistência no processo de produção, garantindo que cada tamanho oferecido aos clientes seja único e de alta qualidade.
 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223699454088187998/aaaaa_resized.png?ex=661acded&is=660858ed&hm=fd06802ee517c59024609bc9d136aacdeea54e6238e1bdc8393dfe2b9dfb7682&" alt="Diagrama Singleton" />
@@ -24,7 +24,9 @@ nos permite gerenciar eficientemente a relação entre tipos e tamanhos de aça�
 </p>
 
 ## Decorator
-O padrão de design Decorator é como uma ferramenta mágica que usamos em nossa loja de açaí. Ele nos permite adicionar ingredientes extras, como cobertura, frutas e granola, aos nossos produtos de forma fácil e flexível. Isso significa que podemos criar diferentes combinações de açaí com sabores únicos para nossos clientes. Além disso, o Decorator nos permite ajustar o preço e a descrição de cada produto conforme adicionamos esses extras. É como se estivéssemos montando um quebra-cabeça de sabores, onde cada peça adicional torna a experiência do cliente ainda mais deliciosa e personalizada.
+O padrão Decorator permite adicionar ingredientes extras nos produtos de nossa loja, como granola, frutas e cobertura. Isso significa que podemos criar diferentes combinações de açaí de acordo com o pedido de cada cliente.
+Além disso, o Decorator nos possibilita ajustar a descrição e o preço de cada produto conforme os extras vão sendo adicionados no produto, garantindo que o cliente saiba exatamente o que está sendo adicionado e quanto custa cada personalização.
+Esse método para adicionar ingredientes também mantém o nosso código flexível para extensões no futuro (caso exista a inclusão de novos ingredientes não é necessário modificar o código atual, apenas estender a classe AcaiDecorator e criar a classe do novo ingrediente).
 
 <p align="center">
     <img src="" />
