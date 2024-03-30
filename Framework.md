@@ -10,3 +10,9 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 ![POMXML_POI](https://cdn.discordapp.com/attachments/899694512002203670/1223654569393782956/poi.JPG?ex=661aa41f&is=66082f1f&hm=47c71e3c1fa4f5d39a36b369bbeeaf8123fc6ad4d14daa34d993743eef54309d&) 
 
 ![Codificando com POI](https://cdn.discordapp.com/attachments/899694512002203670/1223654569901559959/exemplo.JPG?ex=661aa41f&is=66082f1f&hm=b2759a43a13125e7076b13337db29ecb28327340e659739d5810fef7c8318861&)
+
+## Vantagens
+* Facilidade de implementação: framework bem documentado e de fácil implementação.
+* Suporte da Comunidade: Devido ser um projeto de código aberto é mantido pela comunidade de desenvolvedores, ou seja, correções e ajustes estão sempre sendo soltos a comunidade.
+* Projeto Open Source: Como já foi comentado, uma das grandes vantagens é que sempre há uma comunidade disposta a ajudar quando você precisa descobrir como fazer alguma parte do código. 
+ 
