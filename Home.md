@@ -5,9 +5,11 @@
 </p>
 
 ## Qual o objetivo do software
-O objetivo do software AçaiTalk é proporcionar automação para um casal de comerciantes, pais de um dos desenvolvedores do programa. Tomando suas dores as seguintes funcionalidades foram adicionadas a esse projeto
-* Sistemas de cadastro de escolha de tamanho e adicionais do açaí;
-* Sistema de cadastro de funcionários integrado ao firebase(NoSQL);   
+O objetivo do software AçaiTalk é proporcionar automação para um casal de comerciantes, pais de um dos desenvolvedores do programa. Tomando suas dores, as seguintes funcionalidades foram adicionadas a esse projeto.
+* Sistemas de vendas onde acopla escolha de tamanho e adicionais do açaí e geração de seu valor;
+* Sistema de cadastro de funcionários integrado ao Firebase(NoSQL);
+* Sistema de leitura e escrita de devedores em Excel;
+* Sistemas de notificação de novos eventos comemorativos cadastrados.    
 
 
 
