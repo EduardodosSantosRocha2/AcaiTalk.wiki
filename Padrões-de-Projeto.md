@@ -50,8 +50,8 @@ Dessa forma, o pedido é feito de forma consistente e padronizada para todos os 
 </p>
 
 ## Observer
-Quando acontecer algum evento comemorativo na loja de açaí, o padrão visitor consegue emitir alerta para os observadores caso existam atualizações. 
-Usamos o padrão de projeto Visitor para lidar com eventos comemorativos que acontecem em nossa loja de açaí. Esse padrão possibilita ao sistema enviar alerta aos observadores sempre que o sujeito é alterado.
+Quando acontecer algum evento comemorativo na loja de açaí, o padrão observer consegue emitir alerta para os observadores caso existam atualizações. 
+Usamos o padrão de projeto Observer para lidar com eventos comemorativos que acontecem em nossa loja de açaí. Esse padrão possibilita ao sistema enviar alerta aos observadores sempre que o sujeito é alterado.
 No nosso código, o sujeito é um evento Comemorativo (do tipo EventoComemorativo) e o observador é o Instagram, então sempre que alguma propriedade do evento Comemorativo (nome, data e desconto) é adicionada ou atualizada, o observador é notificado e cria um post com esses dados no Instagram.
 Isso proporciona uma maneira eficiente de manter nossos clientes informados sobre eventos especiais e promoções que acontecerão em nossa loja. 
 
