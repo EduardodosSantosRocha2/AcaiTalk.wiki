@@ -2,6 +2,13 @@
 Esse princípio da segregação de interfaces é muito importante, pois preza que as interfaces devem ser separadas para que os clientes dependam apenas dos métodos que precisem, promovendo coesão e fazendo com que as classes não dependam de funcionalidades que não são úteis para elas.
 No nosso projeto de sistema da loja que gerencia a loja de açaí, aplicamos esse princípio visando garantir que cada parte do sistema tenha acesso apenas ao que é necessário a ela. Temos as interfaces IAcai (que possui os métodos relacionados ao açaí) e IAcaiMaker (para ser acessado apenas pelo Singleton e pela Factory, que em conjunto fazem a produção do açaí).
 
+<p align="center">
+    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225991146564620399/Iacai.png?ex=6623243b&is=6610af3b&hm=ff49695d492cdd68005be14bb78f0ffa7c26cc55aeb93af8fd096ac9bc4c3171&=&format=webp&quality=lossless&width=600&height=469" alt="Classe IAcai"/>
+</p>
+
+<p align="center">
+    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225991146862284821/IacaiMaker.png?ex=6623243b&is=6610af3b&hm=59f2602e3064718e92c76b9d5a648fbc0a0045a5a9ca5d70a1e1791ab8c754d3&=&format=webp&quality=lossless&width=600&height=273" alt="TrechoCodigoFactory" />
+</p>
 
 ## Princípio da Responsabilidade Única: 
 O Princípio da Responsabilidade Única também é muito importante no desenvolvimento de um software, pois garante que cada classe terá apenas uma responsabilidade, tornando o código mais organizado, de fácil compreensão e manutenção, pois se estiver dividido em partes basta atualizar aquela parte específica.
