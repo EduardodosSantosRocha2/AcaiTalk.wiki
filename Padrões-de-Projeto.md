@@ -27,6 +27,7 @@ Como nossa loja possui 4 tamanhos de açaí, o padrão de projeto Singleton perm
 ## Decorator
 O padrão Decorator permite adicionar ingredientes extras nos produtos de nossa loja, como granola, frutas e cobertura. Isso significa que podemos criar diferentes combinações de açaí conforme o pedido de cada cliente.
 Além disso, o Decorator nos possibilita ajustar a descrição e o preço de cada produto conforme os extras vão sendo adicionados no produto, garantindo que o cliente saiba exatamente o que está sendo adicionado e quanto custa cada personalização.
+
 Esse método para adicionar ingredientes também mantém o nosso código flexível para extensões no futuro (caso exista a inclusão de novos ingredientes não é necessário modificar o código atual, apenas estender a classe AcaiDecorator e criar a classe do novo ingrediente).
 
 <p align="center">
@@ -39,6 +40,7 @@ Esse método para adicionar ingredientes também mantém o nosso código flexív
 
 ## Fachada
 Utilizamos a Fachada para evitar a repetição de código e tornar nosso processo mais eficiente, pois percebemos que todos os itens possuem etapas comuns, independente do tamanho. Sendo assim, criamos uma fachada que possui o método ReadyRequest que simula o pedido, e dentro dele está a chamada aos métodos de produzir, embalar e precificar os produtos.
+
 Dessa forma, o pedido é feito de forma consistente e padronizada para todos os produtos, economizando tempo e recursos e fornece uma interface simplificada e unificada, ao encapsular grande parte da complexidade do sistema.
 
 <p align="center">
@@ -52,6 +54,7 @@ Dessa forma, o pedido é feito de forma consistente e padronizada para todos os 
 ## Observer
 Quando acontecer algum evento comemorativo na loja de açaí, o padrão observer consegue emitir alerta para os observadores caso existam atualizações. 
 Usamos o padrão de projeto Observer para lidar com eventos comemorativos que acontecem em nossa loja de açaí. Esse padrão possibilita ao sistema enviar alerta aos observadores sempre que o sujeito é alterado.
+
 No nosso código, o sujeito é um evento Comemorativo (do tipo EventoComemorativo) e o observador é o Instagram, então sempre que alguma propriedade do evento Comemorativo (nome, data e desconto) é adicionada ou atualizada, o observador é notificado e cria um post com esses dados no Instagram.
 Isso proporciona uma maneira eficiente de manter nossos clientes informados sobre eventos especiais e promoções que acontecerão em nossa loja. 
 
