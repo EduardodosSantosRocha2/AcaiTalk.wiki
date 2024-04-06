@@ -1,5 +1,6 @@
 ## Princípio da Segregação de Interfaces:
 Esse princípio da segregação de interfaces é muito importante, pois preza que as interfaces devem ser separadas para que os clientes dependam apenas dos métodos que precisem, promovendo coesão e fazendo com que as classes não dependam de funcionalidades que não são úteis para elas.
+
 No nosso projeto de sistema da loja que gerencia a loja de açaí, aplicamos esse princípio visando garantir que cada parte do sistema tenha acesso apenas ao que é necessário a ela. Temos as interfaces IAcai (que possui os métodos relacionados ao açaí) e IAcaiMaker (para ser acessado apenas pelo Singleton e pela Factory, que em conjunto fazem a produção do açaí).
 
 <p align="center">
@@ -12,6 +13,7 @@ No nosso projeto de sistema da loja que gerencia a loja de açaí, aplicamos ess
 
 ## Princípio da Responsabilidade Única: 
 O Princípio da Responsabilidade Única também é muito importante no desenvolvimento de um software, pois garante que cada classe terá apenas uma responsabilidade, tornando o código mais organizado, de fácil compreensão e manutenção, pois se estiver dividido em partes basta atualizar aquela parte específica.
+
 Dividimos o nosso projeto em várias classes com métodos específicos para cada uma delas, para garantir a melhor compreensão do código e fácil manutenção caso necessário. Por exemplo, temos classes separadas para implementar os padrões de projeto Decorator, Observer, Singleton e Template, como é possível perceber na classe Factory(AcaiStore1) e Observer(Instagram).
 
 <p align="center">
@@ -31,9 +33,10 @@ Em nosso projeto, as classes se preocupam apenas com as suas próprias responsab
 
 ## Aberto e fechado
 O Princípio Aberto/Fechado diz que uma classe deve estar aberta para extensão e fechada para modificação, ou seja, é possível estender uma classe para adicionar novas funcionalidades sem precisar alterar seu código original, garantindo que o sistema seja flexível a mudanças.
+
 Em nosso projeto esse princípio está sendo utilizado em dois casos:
-A lógica de criação dos tamanhos de açaí está centralizada na Factory, então caso no futuro a loja decida vender um novo tamanho de açaí, basta criar uma classe que estende o padrão de projeto fábrica e implementá-la.
-Caso exista a inclusão de novos ingredientes como coberturas adicionais nos açaís, não é necessário modificar o código atual. Basta estender AcaiDecorator e implementar a classe do novo ingrediente.
+* A lógica de criação dos tamanhos de açaí está centralizada na Factory, então caso no futuro a loja decida vender um novo tamanho de açaí, basta criar uma classe que estende o padrão de projeto fábrica e implementá-la.
+* Caso exista a inclusão de novos ingredientes como coberturas adicionais nos açaís, não é necessário modificar o código atual. Basta estender AcaiDecorator e implementar a classe do novo ingrediente.
 
 <p align="center">
     <img src="https://media.discordapp.net/attachments/1225940923079458910/1225993042960453744/AcaiDecorator.png?ex=662325ff&is=6610b0ff&hm=f34e9ebe443ef4148e5b670f5baddfc6a1ebea1dcb19f8b5f22c8d6cf0c86c60&=&format=webp&quality=lossless&width=600&height=725" alt="Princípio aberto/fechado na classe decorator."/>
