@@ -14,7 +14,7 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 </p>
 
 <p align="center">
-    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225940958261153822/criarArquivoFramework.png?ex=6622f57d&is=6610807d&hm=764b3b680540259795800bcc4cd44f78c6ed463ef4632446e90dc47c3e1f417c&=&format=webp&quality=lossless&width=500&height=250" alt="Codificando com POI"/>
+    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225940958261153822/criarArquivoFramework.png?ex=6622f57d&is=6610807d&hm=764b3b680540259795800bcc4cd44f78c6ed463ef4632446e90dc47c3e1f417c&=&format=webp&quality=lossless&width=486&height=389" alt="Codificando com POI"/>
 </p>
 
 ## Vantagens
