@@ -36,6 +36,6 @@ A lógica de criação dos tamanhos de açaí está centralizada na Factory, ent
 Caso exista a inclusão de novos ingredientes como coberturas adicionais nos açaís, não é necessário modificar o código atual. Basta estender AcaiDecorator e implementar a classe do novo ingrediente.
 
 <p align="center">
-    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225993042960453744/AcaiDecorator.png?ex=662325ff&is=6610b0ff&hm=f34e9ebe443ef4148e5b670f5baddfc6a1ebea1dcb19f8b5f22c8d6cf0c86c60&=&format=webp&quality=lossless&width=390&height=469" alt="Princípio aberto/fechado na classe decorator."/>
+    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225993042960453744/AcaiDecorator.png?ex=662325ff&is=6610b0ff&hm=f34e9ebe443ef4148e5b670f5baddfc6a1ebea1dcb19f8b5f22c8d6cf0c86c60&=&format=webp&quality=lossless&width=600&height=725" alt="Princípio aberto/fechado na classe decorator."/>
 </p>
 
