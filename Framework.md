@@ -10,7 +10,7 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 
 ## Trecho de código
 <p align="center">
-    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225940958592630847/depend_apache_poi.png?ex=6622f57d&is=6610807d&hm=cead819ba2609b33411686005eef71afa3c53e2ad08f5067b137436718d2afa9&=&format=webp&quality=lossless&width=486&height=389" alt="Trecho de código POI"/>
+    <img src="https://media.discordapp.net/attachments/1225940923079458910/1225940958592630847/depend_apache_poi.png?ex=6622f57d&is=6610807d&hm=cead819ba2609b33411686005eef71afa3c53e2ad08f5067b137436718d2afa9&=&format=webp&quality=lossless&width=710&height=389" alt="Trecho de código POI"/>
 </p>
 
 <p align="center">
