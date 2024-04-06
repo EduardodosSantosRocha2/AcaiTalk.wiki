@@ -12,7 +12,7 @@ No nosso projeto de sistema da loja que gerencia a loja de açaí, aplicamos ess
 
 ## Princípio da Responsabilidade Única: 
 O Princípio da Responsabilidade Única também é muito importante no desenvolvimento de um software, pois garante que cada classe terá apenas uma responsabilidade, tornando o código mais organizado, de fácil compreensão e manutenção, pois se estiver dividido em partes basta atualizar aquela parte específica.
-Dividimos o nosso projeto em várias classes com métodos específicos para cada uma delas, para garantir a melhor compreensão do código e fácil manutenção caso necessário. Por exemplo, temos classes separadas para implementar os padrões de projeto Decorator, Observer, Singleton e Template, como é possível perceber na classe factory(AcaiStore1) e Obsever(Instagram).
+Dividimos o nosso projeto em várias classes com métodos específicos para cada uma delas, para garantir a melhor compreensão do código e fácil manutenção caso necessário. Por exemplo, temos classes separadas para implementar os padrões de projeto Decorator, Observer, Singleton e Template, como é possível perceber na classe Factory(AcaiStore1) e Observer(Instagram).
 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735454927421611/factory.png?ex=661aef74&is=66087a74&hm=10c3f29720419e6da76a0cdf55bc7b679b9b925b15ef5c9651f87404131cf837&" alt="TrechoCodigoFactory" width="900" height="700"/>
