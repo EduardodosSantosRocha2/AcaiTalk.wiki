@@ -5,7 +5,7 @@ O Firebase foi fundado em 2011 como uma startup de banco de dados em tempo real 
 Destaca-se pela integração com outros serviços do Google, como o Google Analytics, para insights sobre o comportamento do usuário e desempenho do aplicativo. Simplifica o ciclo de vida do desenvolvimento de aplicativos, permitindo mais foco na experiência do usuário e menos na infraestrutura. O Firestone, do Firebase é um banco de dados orientado a documentos.
 
 ## Utilização no projeto
-No seguinte o banco de dados Firebase(NoSQL) foi utilizado para armazenar as informações dos funcionários da empresa AcaiTalk
+O banco de dados Firebase(NoSQL) foi utilizado para armazenar as informações dos funcionários da empresa AcaiTalk, para manter um controle dos funcionários. 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/784556382195679292/1226974463363383296/c1.png?ex=6626b804&is=66144304&hm=6c967dcdbbb3314ff7013cb35ef4d834c15be0aa4c722caec8ad12dac49f7f1a&" alt=""/>
 </p>
