@@ -1,4 +1,4 @@
-### Abaixo será apresentado os padrões de projetos usados:
+# Apresentação dos padrões de projetos usados
 
 ## Factory
 Implementamos o padrão Factory para simplificar a criação dos quatro tipos de açaí de nossa loja, que variam conforme o tamanho (small, medium, large e extra large). Com esse padrão de projeto, centralizamos o processo de criação dos objetos em um único lugar e quando o cliente escolhe um determinado tamanho de açaí basta percorrer o código da fábrica e o açaí é criado. O uso do Factory é muito importante para garantir a eficiência, consistência e organização no processo de criar os açaís, ao organizar a lógica de criação de todos os tamanhos em um mesmo lugar em vez de espalhar o código por diversas partes do projeto. Isso simplifica o código deixando-o mais fácil de entender e manter, além de estar aberto a extensões no futuro caso a loja decida vender um novo tamanho basta adicioná-lo na fábrica.
