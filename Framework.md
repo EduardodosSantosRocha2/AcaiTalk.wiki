@@ -31,7 +31,7 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 O grupo decidiu em utilizar o framework Lombok, que elimina a verbosidade das classes ao criar os métodos (No contexto do nosso projeto, a classe “”) getters, setters, métodos construtores, padrão builder, entre outros, reduzindo a quantidade de código a ser digitada, onde seu foco é a produtividade. Portanto, o programador pode focar em outras tarefas no que realmente é importante.
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223649071202435092/apache_poi_logo_icon_170566.png?ex=661a9f00&is=66082a00&hm=eaebd3f38ccf18e17a4ae21fc235677955bbc828cd6af29a7e77d72136e2972f&" alt="Logo apache POI"/>
+    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227825965678198784/1_Jt34KK87zw10NOLYqU-CNQ-Photoroom.png-Photoroom.png?ex=6629d10a&is=66175c0a&hm=0b38b3f27161e81b9afa1e456869ac80a88deedbb68115c60c02336a5caa16a6&" alt="Logo Lombok"/>
 </p>
 
 ## Escolha do Framework
