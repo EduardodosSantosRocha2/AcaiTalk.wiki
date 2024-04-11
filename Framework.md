@@ -1,4 +1,4 @@
-## Apache POI
+# Apache POI
 Apache POI é um framework Java utilizado para leitura e escrita em um documento do Microsoft Office, sendo um framework controlado pela fundação Apache estando em sua versão 5.2.5 que tem data de lançamento novembro de 2023. 
 
 <p align="center">
@@ -27,7 +27,7 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 * Qualidade do código pode ser variável devido a diferentes contribuidores.
 * Uso de código aberto pode introduzir riscos de segurança e confiabilidade.
 
-## Lombok
+# Lombok
 Lombok é um framework Java utilizado para reduzir a verbosidade de códigos em java, sendo um framework controlado pela organização Lombok estando em sua versão 1.18.32
 
 <p align="center">
@@ -39,11 +39,11 @@ O grupo decidiu em utilizar o framework Lombok, que elimina a verbosidade das cl
 
 ## Trecho de código
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828814961315911/l1.PNG?ex=6629d3b1&is=66175eb1&hm=5f9949ba36eb661d905c46f64b5fdc74c09a8f73231e9781f33d0779b6773992&" alt="Trecho de código Lombok"/>
+    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828814961315911/l1.PNG?ex=6629d3b1&is=66175eb1&hm=5f9949ba36eb661d905c46f64b5fdc74c09a8f73231e9781f33d0779b6773992&" alt="Trecho de código Lombok" width="600" height="327"/>
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828815204716594/l2.png?ex=6629d3b1&is=66175eb1&hm=0fbf7c563e07861dbbf9ba0437a5aec58ad5e79e12e3caa548ae03d018141ba0&" alt="Trecho de código Lombok"/>
+    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828815204716594/l2.png?ex=6629d3b1&is=66175eb1&hm=0fbf7c563e07861dbbf9ba0437a5aec58ad5e79e12e3caa548ae03d018141ba0&" alt="Trecho de código Lombok" width="600" height="480"/>
 </p>
 
 ## Vantagens
