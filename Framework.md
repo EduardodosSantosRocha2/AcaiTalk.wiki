@@ -28,7 +28,7 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 * Uso de código aberto pode introduzir riscos de segurança e confiabilidade.
 
 ## Lombok
-
+Lombok é um framework Java utilizado para reduzir a verbosidade de códigos em java, sendo um framework controlado pela organização Lombok estando em sua versão 1.18.32
 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227825965678198784/1_Jt34KK87zw10NOLYqU-CNQ-Photoroom.png-Photoroom.png?ex=6629d10a&is=66175c0a&hm=0b38b3f27161e81b9afa1e456869ac80a88deedbb68115c60c02336a5caa16a6&" alt="Logo Lombok"/>
