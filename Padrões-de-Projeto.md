@@ -14,7 +14,7 @@ Implementamos o padrão Factory para simplificar a criação dos quatro tipos de
 </p>
 
 ## Singleton
-Como nossa loja possui 4 tamanhos de açaí, o padrão de projeto Singleton permite garantir que será criada apenas uma instância para cada tamanho disponível, ou seja, independente do tamanho escolhido pelo cliente, o sistema terá apenas uma instância que corresponde a esse tamanho de açaí. Isso garante a consistência no processo de produção, garantindo que cada tamanho oferecido aos clientes seja único e de alta qualidade.
+O padrão de projeto Singleton garante uma única instância para a loja, assegurando a centralização e consistência das informações em toda a aplicação.
 
 <p align="center">
     <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733881782538360/aaaaa.png?ex=661aedfd&is=660878fd&hm=ae2c95b4e6deb664b4349553223580b2ea7c5c6b501e84a708b94b101735628f&" alt="Diagrama Singleton" />
