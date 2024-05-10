@@ -1,7 +1,7 @@
 # Bem-vindo ao wiki do AçaiTalk!
 
 <p align="center">
-    <img src="https://media.discordapp.net/attachments/899694512002203670/1223645295058092083/AcaiTalklogo.jpg?ex=661a9b7c&is=6608267c&hm=44ec5d4b36d18daff88c676404650965630aee2b74c86b4d4963488cd258a7e2&=&format=webp&width=468&height=468" alt="Logo AcaiTalk" />
+    <img src="https://media.discordapp.net/attachments/899694512002203670/1223645295058092083/AcaiTalklogo.jpg?ex=663f857c&is=663e33fc&hm=cbc5ea240cdd0dcc938e25296011230ff0d1b6c0c2b9c78f8a9eb20696801b28&=&format=webp&width=676&height=676" alt="Logo AcaiTalk" />
 </p>
 
 ## Qual o objetivo do software
