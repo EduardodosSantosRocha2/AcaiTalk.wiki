@@ -5,23 +5,23 @@ Implementamos o padrão Factory para simplificar a criação dos quatro tipos de
 
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735133585150153/image_3.png?ex=661aef27&is=66087a27&hm=7a5d76d300590bbd078642eca88b0a89ddae41ca5097222f34cc6254b56fcf81&" alt="Diagrama Factory"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223692368889249943/a_resized.JPG?ex=663fb153&is=663e5fd3&hm=bbfc26ae50350a89666b859a11db98b957bd1afe9566c5013bf325a235b1607f&" alt="Diagrama Factory"/>
 </p>
 
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735454927421611/factory.png?ex=661aef74&is=66087a74&hm=10c3f29720419e6da76a0cdf55bc7b679b9b925b15ef5c9651f87404131cf837&" alt="TrechoCodigoFactory" width="900" height="700"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223693116645703813/factoryAcaiStore1_resized_1.png?ex=663fb206&is=663e6086&hm=af1708e8effaa618a775dd8b46bcfeb64f56a177725d60edfd11fca6e688005e&" alt="TrechoCodigoFactory"/>
 </p>
 
 ## Singleton
 O padrão de projeto Singleton garante uma única instância para a loja, assegurando a centralização e consistência das informações em toda a aplicação.
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733881782538360/aaaaa.png?ex=661aedfd&is=660878fd&hm=ae2c95b4e6deb664b4349553223580b2ea7c5c6b501e84a708b94b101735628f&" alt="Diagrama Singleton" />
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223699454088187998/aaaaa_resized.png?ex=663fb7ed&is=663e666d&hm=2117c28dd4fa88f657c2cdc76951bdfdb9d54f99de882f7ba5ba49d816e60543&" alt="Diagrama Singleton" />
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734127866675301/SingletonAcaiStore1.png?ex=661aee37&is=66087937&hm=3dfbc168d32f560ab16cae83a144d52d23134607565087db4ea4df891109e75f&" alt="TrechoCodigoSingleton" width="900" height="700"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223700059313410088/SingletonAcaiStore1_resized.png?ex=663fb87d&is=663e66fd&hm=c8fb67bafe1f15a9751951c43b4a790c4f86c97e9d412923bfc598300ae27c05&" alt="TrechoCodigoSingleton" />
 </p>
 
 ## Decorator
@@ -31,11 +31,11 @@ Além disso, o Decorator nos possibilita ajustar a descrição e o preço de cad
 Esse método para adicionar ingredientes também mantém o nosso código flexível para extensões no futuro (caso exista a inclusão de novos ingredientes não é necessário modificar o código atual, apenas estender a classe AcaiDecorator e criar a classe do novo ingrediente).
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223731868873265204/12a17ced-1b79-4d0c-9dbc-6169fee15eba.jpg?ex=661aec1d&is=6608771d&hm=9271da6da037fb74ab358fda5b45ffc09e9f7f6f92d091bff9f439d074e4c17c&" alt="DiagramaDecorator"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223731868873265204/12a17ced-1b79-4d0c-9dbc-6169fee15eba.jpg?ex=663f2d5d&is=663ddbdd&hm=abb4aa0c5cdd06ddc2f71ece9b27a9ef9da22b873dc79e8cd00d533a787f9eed&" alt="DiagramaDecorator"/>
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733652278743080/decorator.png?ex=661aedc6&is=660878c6&hm=1bbb9335d90191417588315df5ff53268161125c6a9cc6fe3a9a1df5d5abbe4e&" alt="TrechoCodigoDecorator" width="900" height="700"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223733652278743080/decorator.png?ex=663f2f06&is=663ddd86&hm=cabb8657dab40484a37bf2741c8877b2baee54f326e00bad434f00778f1b1a7f&" alt="TrechoCodigoDecorator" width="900" height="700"/>
 </p>
 
 ## Fachada
@@ -44,11 +44,11 @@ Utilizamos a Fachada para evitar a repetição de código e tornar nosso process
 Dessa forma, o pedido é feito de forma consistente e padronizada para todos os produtos, economizando tempo e recursos e fornece uma interface simplificada e unificada, ao encapsular grande parte da complexidade do sistema.
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734335459299440/fachada.JPG?ex=661aee69&is=66087969&hm=158a0b872b70e8201b4fccd4fde257eb7a6c1a49652649ea1fcd95c71df93865&" alt="DiagramaFachada"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734335459299440/fachada.JPG?ex=663f2fa9&is=663dde29&hm=5b2f857a25cddcaa76b7521510e3a439ff63554b5c6427ad9f5801398cd64b03&" alt="DiagramaFachada"/>
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734971219574915/facade.png?ex=661aef01&is=66087a01&hm=47da6f7effc4a8773ab8d19e60393e86da4ea1e8677b246760b67fa0cd2c6d45&" alt="TrechoCodigoFachada" width="900" height="700"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223734971219574915/facade.png?ex=663f3041&is=663ddec1&hm=3443db45247683db1bbdc3f810af14fb743ddfd8a0e8a0b3e0cc9c4f248f96f5&" alt="TrechoCodigoFachada" width="900" height="700"/>
 </p>
 
 ## Observer
@@ -60,9 +60,9 @@ Isso proporciona uma maneira eficiente de manter nossos clientes informados sobr
 
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735840908513310/cec5b92a-7c0d-4cf6-b89e-817f8cc6545f.jpg?ex=661aefd0&is=66087ad0&hm=eb29fd9002a77937f7764adcae4ca75212b6e5922fb3bec47a87096ba5026bc5&" alt="DiagramaObserver"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223735840908513310/cec5b92a-7c0d-4cf6-b89e-817f8cc6545f.jpg?ex=663f3110&is=663ddf90&hm=0d0f2eaca3a9b36fd57f18cae2a11019b7715ffb53a6f9beaca52803a1be6543&" alt="DiagramaObserver"/>
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223737051762131024/obsever.png?ex=661af0f1&is=66087bf1&hm=ce649519b6b7bae76fb69b8490129ee5d1e39bee80f8482089ce178b2ce9bbf5&" alt="TrechoCodigoObserver" width="900" height="700"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223737051762131024/obsever.png?ex=663f3231&is=663de0b1&hm=f2eaccc477f5dba68e6a76269dab5655da4738ffb94e68429131a6a12aa32e52&" alt="TrechoCodigoObserver" width="900" height="700"/>
 </p>
