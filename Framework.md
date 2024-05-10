@@ -2,7 +2,7 @@
 Apache POI é um framework Java utilizado para leitura e escrita em um documento do Microsoft Office, sendo um framework controlado pela fundação Apache estando em sua versão 5.2.5 que tem data de lançamento novembro de 2023. 
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223649071202435092/apache_poi_logo_icon_170566.png?ex=661a9f00&is=66082a00&hm=eaebd3f38ccf18e17a4ae21fc235677955bbc828cd6af29a7e77d72136e2972f&" alt="Logo apache POI"/>
+    <img src="https://cdn.discordapp.com/attachments/899694512002203670/1223649071202435092/apache_poi_logo_icon_170566.png?ex=663f8900&is=663e3780&hm=9e7b96c18db2d207d433d1f87666161da5d6fc144d7a6ba941b8add38c3b7be6&" alt="Logo apache POI"/>
 </p>
 
 ## Escolha do Framework
@@ -31,7 +31,7 @@ Para enfrentar o desafio de ler a lista de devedores no Excel, a equipe optou po
 Lombok é um framework Java utilizado para reduzir a verbosidade de códigos em java, sendo um framework controlado pela organização Lombok estando em sua versão 1.18.32
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227825965678198784/1_Jt34KK87zw10NOLYqU-CNQ-Photoroom.png-Photoroom.png?ex=6629d10a&is=66175c0a&hm=0b38b3f27161e81b9afa1e456869ac80a88deedbb68115c60c02336a5caa16a6&" alt="Logo Lombok"/>
+    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227825965678198784/1_Jt34KK87zw10NOLYqU-CNQ-Photoroom.png-Photoroom.png?ex=663f91ca&is=663e404a&hm=0b491870269a38c3122b4d7461b40c15f6511cce2c076b3d87c58249e7a4bce1&" alt="Logo Lombok"/>
 </p>
 
 ## Escolha do Framework
@@ -39,11 +39,11 @@ O grupo decidiu em utilizar o framework Lombok, que elimina a verbosidade das cl
 
 ## Trecho de código
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828814961315911/l1.PNG?ex=6629d3b1&is=66175eb1&hm=5f9949ba36eb661d905c46f64b5fdc74c09a8f73231e9781f33d0779b6773992&" alt="Trecho de código Lombok" width="600" height="327"/>
+    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828814961315911/l1.PNG?ex=663f9471&is=663e42f1&hm=a4b0e1040926ff56feb383b77567730d7f71ff372632c19c624a7b8446b95980&" alt="Trecho de código Lombok" width="600" height="327"/>
 </p>
 
 <p align="center">
-    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828815204716594/l2.png?ex=6629d3b1&is=66175eb1&hm=0fbf7c563e07861dbbf9ba0437a5aec58ad5e79e12e3caa548ae03d018141ba0&" alt="Trecho de código Lombok" width="600" height="480"/>
+    <img src="https://cdn.discordapp.com/attachments/784556382195679292/1227828815204716594/l2.png?ex=663f9471&is=663e42f1&hm=a57ee21cca02a1448bf9c3145b4e5523c5910a1c0b8ed237e2860d18ec168f7b&" alt="Trecho de código Lombok" width="600" height="480"/>
 </p>
 
 ## Vantagens
